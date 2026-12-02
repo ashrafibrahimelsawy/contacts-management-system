@@ -54,6 +54,10 @@
       <Project>{aef61b9b-09ed-41dd-93ed-b0ba86fcf8d7}</Project>
       <Name>Buisnies layer for contacts</Name>
     </ProjectReference>
+    <ProjectReference Include="..\dataaccess\dataaccess for contacts.csproj">
+      <Project>{14D07DBC-2BB8-4792-82E0-22153C8D2517}</Project>
+      <Name>dataaccess for contacts</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

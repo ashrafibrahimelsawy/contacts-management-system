@@ -54,6 +54,7 @@ namespace WindowsFormsApp1
         {
             EidtContactsForm EditForm = new EidtContactsForm(-1);
             EditForm.ShowDialog();
+            _RefreshDgvList();
         }
     }
 }

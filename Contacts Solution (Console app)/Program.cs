@@ -19,7 +19,7 @@ internal class Program
             Console.WriteLine(contact.countryid);
             Console.WriteLine(contact.Address);
             Console.WriteLine(contact.DateOfBirth);
-            Console.WriteLine(contact.imagepath);
+            Console.WriteLine(contact.imagepath == "" ? "(no image)" : contact.imagepath);
         }
         else
         {

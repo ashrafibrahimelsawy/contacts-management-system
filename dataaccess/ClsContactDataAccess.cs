@@ -166,7 +166,7 @@ namespace dataaccess
                     adress = (string)reader["Address"];
                     dateofbirth = (DateTime)reader["DateOfBirth"];
                     countryid = (int)reader["CountryID"];
-                   imagepath = reader["ImagePath"] as string ?? "no image path";
+                   imagepath = reader["ImagePath"] as string ?? "";
                    //  imagepath = reader["ImagePath"] != DBNull.Value ? reader["ImagePath"].ToString() : "null"; 
                 }
                 else
